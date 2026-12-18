@@ -3,10 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>3D Printing</title>
     <link rel="stylesheet" href="css/fromscratch.css">
 </head>
 <body>
-    
+    <div class="introduction">
+        <header class="page-header">
+            <h1 id="top">Why 3D Printing Is the Greatest</h1>
+            <nav class="page-links" aria-label="Site navigation">
+                <a class="home-link" href="index.html">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+                        <path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/>
+                    </svg>
+                    Home
+                </a>
+                <a class="home-link" href="webapp.html">Geography Quiz</a>
+            </nav>
+        </header>
+        <h4>Welcome to an introduction in 3D Printing. A wonderful hobby blending all the creativity of fine art with the meticulousness of modern tech skills. Get ready to make something amazing!</h4>
+        <figure class="printer-photo">
+            <img src="assets/img/ender3.jpeg" alt="Ender-3 3D printer" width="400">
+            <figcaption>The beloved Ender-3, the most popular 3D Printer of all time (and the one I use!)</figcaption>
+        </figure>
+    </div>
+
+    <div class="filaments">
+        <h3>Once you've acquired a printer, the first order of business is ususally to buy filament as well! Here are some of the major contenders.</h3>
+        <ol>
+            <li><span class="filament-pla">PLA</span>
+                <ul>
+                    <li>easy to print</li>
+                    <li>available in many colors</li>
+                    <li>great for beginners</li>
+                </ul>
+            </li>
+            <br>
+            <li><span class="filament-petg">PETG</span>
+                <ul>
+                    <li>water-resistant</li>
+                    <li>durable</li>
+                    <li>resists cracking on impact</li>
+                </ul>
+            </li>
+            <br>
+            <li><span class="filament-abs">ABS</span>
+                <ul>
+                    <li>heat-resistant</li>
+                    <li>more difficult to print than PLA because it can warp as it cools</li>
+                    <li>i honestly cannot stand this stuff</li>
+                </ul>
+            </li>
+            <br>
+            <li><span class="filament-tpu">TPU</span>
+                <ul>
+                    <li>flexible and stretchy</li>
+                    <li>resists wear and tear</li>
+                    <li>usually prints best at slower speeds</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <div class="print-video">
+        <h3>Got your filament? It's time to print! Here are some ideas.</h3>
+        <iframe
+            src="https://www.youtube.com/embed/P1exO19Unh0"
+            title="3D printing video on YouTube"
+            class="youtube-video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="international-printing">
+        <h3>3D Printing Internationally</h3>
+        <div class="dashboard-frame">
+            <div class="tableauPlaceholder" id="viz1797572568160" style="position: relative">
+                <noscript>
+                    <a href="https://public.tableau.com/views/AdditiveManufacturing/Dashboard1">
+                        <img alt="3D Printing Internationally" src="https://public.tableau.com/static/images/Ad/AdditiveManufacturing/Dashboard1/1_rss.png">
+                    </a>
+                </noscript>
+                <object class="tableauViz" style="display: none" aria-label="3D Printing Internationally">
+                    <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+                    <param name="embed_code_version" value="3">
+                    <param name="site_root" value="">
+                    <param name="name" value="AdditiveManufacturing/Dashboard1">
+                    <param name="tabs" value="no">
+                    <param name="toolbar" value="yes">
+                    <param name="static_image" value="https://public.tableau.com/static/images/Ad/AdditiveManufacturing/Dashboard1/1.png">
+                    <param name="animate_transition" value="yes">
+                    <param name="display_static_image" value="yes">
+                    <param name="display_spinner" value="yes">
+                    <param name="display_overlay" value="yes">
+                    <param name="display_count" value="yes">
+                    <param name="language" value="en-US">
+                </object>
+            </div>
+        </div>
+        <script>
+            const frame = document.querySelector('.dashboard-frame');
+            function sizeDashboard() {
+                const width = frame.clientWidth;
+                const viz = frame.querySelector('iframe, object');
+                if (!viz || !width) return;
+                viz.style.width = '100%';
+                viz.style.height = (width <= 500 ? 727 : Math.max(587, Math.ceil(width * 0.75))) + 'px';
+            }
+            sizeDashboard();
+            new ResizeObserver(sizeDashboard).observe(frame);
+        </script>
+        <script src="https://public.tableau.com/javascripts/api/viz_v1.js"></script>
+    </div>
+
+    <a class="back-to-top" href="#top">Back to Top</a>
 </body>
 </html>

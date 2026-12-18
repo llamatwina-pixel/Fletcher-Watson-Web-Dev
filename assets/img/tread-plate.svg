@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#d5dce0"/>
+      <stop offset=".25" stop-color="#909ba3"/>
+      <stop offset=".65" stop-color="#5a656d"/>
+      <stop offset="1" stop-color="#252c32"/>
+    </linearGradient>
+    <path id="rib" d="M-13 0Q0-6 13 0Q0 6-13 0Z"/>
+    <g id="pair">
+      <use href="#rib" transform="translate(12 12) rotate(-45)"/>
+      <use href="#rib" transform="translate(36 12) rotate(45)"/>
+      <use href="#rib" transform="translate(12 36) rotate(45)"/>
+      <use href="#rib" transform="translate(36 36) rotate(-45)"/>
+    </g>
+  </defs>
+  <use href="#pair" y="1.5" fill="#10161b"/>
+  <use href="#pair" fill="url(#steel)"/>
+</svg>

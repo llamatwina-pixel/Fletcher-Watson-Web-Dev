@@ -10796,3 +10796,72 @@ header.masthead .post-heading .meta a {
     font-size: 2.25rem;
   }
 }
+.header-band,
+.footer-band {
+  margin-inline: calc(0px - var(--page-gutter, 0px));
+  min-height: clamp(3rem, 6vw, 4.5rem);
+  background:
+    url("../assets/img/tread-plate.svg") center repeat,
+    linear-gradient(110deg, #30383f, #59636b 40%, #343c43 85%);
+  box-shadow: inset 0 1px #ffffff38, inset 0 -2px #10161b99;
+}
+
+.header-band,
+.footer-band {
+  display: grid;
+  place-items: center;
+  padding: 0.5rem 1rem;
+  text-align: center;
+}
+
+.header-band a,
+.footer-band small {
+  padding: 0.35rem 1rem;
+  border-radius: 0.35rem;
+  background: #182027;
+  color: #fff;
+}
+
+.header-band a {
+  justify-self: end;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.header-band a:hover,
+.header-band a:focus-visible {
+  background: #344957;
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Homepage résumé palette */
+.resume-page .site-heading h1 {
+  color: #fff5e5;
+  text-shadow: 0 2px 8px #10192199;
+}
+
+.resume-page .education-title,
+.resume-page .post-subtitle {
+  color: #bed9ea;
+}
+
+.resume-page .experience-title,
+.resume-page li::marker {
+  color: #eac8a6;
+}
+
+.resume-page .service-title {
+  color: #b9dfd3;
+}
+
+.resume-page .post-title {
+  color: #d9cde8;
+}
+
+.resume-page h4,
+.resume-page li,
+.resume-page .post-meta {
+  color: #e0e6ea;
+}

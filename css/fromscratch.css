@@ -1,3 +1,203 @@
-body{
-    background-color: lightblue;
+body {
+    margin: 0;
+    --page-gutter: clamp(1rem, 4vw, 4rem);
+    padding-inline: var(--page-gutter);
+    font-family: Helvetica, Arial, sans-serif;
+    color: #f2f5f7;
+    background-color: #24292e;
+    /* Fine horizontal grain beneath a soft diagonal reflection. */
+    background-image:
+        repeating-linear-gradient(0deg, #ffffff08 0 1px, transparent 1px 4px, #00000012 4px 5px, transparent 5px 7px),
+        repeating-linear-gradient(0.2deg, transparent 0 3px, #ffffff06 3px 4px, transparent 4px 11px),
+        linear-gradient(110deg, #16191c, #30363c 23%, #454c52 36%, #252a2f 57%, #343a40 80%, #181b1e);
+}
+
+.introduction,
+.filaments,
+.print-video,
+.international-printing {
+    position: relative;
+    max-width: 1200px;
+    margin: clamp(1rem, 3vw, 2rem) auto;
+    padding: clamp(1rem, 3vw, 2rem);
+    background: linear-gradient(120deg, #283139ed, #151b20ed);
+    border: 1px solid #91a8b65c;
+    border-top-color: #b4cbd99c;
+    border-radius: 0.85rem;
+    box-shadow: 0 6px 18px #0003;
+}
+
+.filaments {
+    box-sizing: border-box;
+    width: 85%;
+    max-width: 1076px;
+}
+
+.filaments h3,
+.print-video h3,
+.international-printing h3 {
+    margin-top: 0;
+}
+
+.dashboard-frame {
+    overflow-x: auto;
+}
+
+.dashboard-frame img {
+    max-width: 100%;
+}
+
+.introduction .printer-photo,
+.filaments ol,
+.print-video .youtube-video {
+    margin-bottom: 0;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid #b4cbd966;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: clamp(1.35rem, 4vw, 2rem);
+    text-wrap: balance;
+}
+
+.home-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid #b4cbd980;
+    border-radius: 0.4rem;
+    background: #17212a99;
+    color: #d9eaf4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-link:hover,
+.home-link:focus-visible {
+    background: #375065;
+    border-color: #b4cbd9;
+}
+
+a {
+    color: #a8dfff;
+}
+
+h3 {
+    color: #b4cbd9;
+}
+
+.filament-pla { color: #b9d6e8; }
+.filament-petg { color: #bcdacc; }
+.filament-abs { color: #e5cdb5; }
+.filament-tpu { color: #d3c8e5; }
+
+.printer-photo {
+    max-width: 400px;
+    margin-inline: min(40px, 4vw);
+}
+
+.printer-photo img {
+    border-radius: 0.85rem;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.printer-photo figcaption {
+    margin-top: 0.6rem;
+    color: #d1dce3;
+    font-size: 0.95rem;
+    line-height: 1.45;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.youtube-video {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 2rem auto;
+    border: 0;
+}
+
+.back-to-top {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 2rem;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.4rem;
+    background-color: #164766;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-to-top:hover,
+.back-to-top:focus-visible {
+    background-color: #0b3048;
+    text-decoration: underline;
+}
+
+.introduction a,
+.back-to-top {
+    transition: background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.introduction a:hover,
+.back-to-top:hover {
+    box-shadow: 0 0 0 2px #93c8e6, 0 4px 14px #0004;
+}
+
+.introduction a:focus-visible,
+.back-to-top:focus-visible {
+    outline: 3px solid #a8dfff;
+    outline-offset: 3px;
+}
+
+@media (max-width: 36rem) {
+    .page-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .printer-photo {
+        margin-inline: auto;
+    }
+
+    .filaments ol,
+    .filaments ul {
+        padding-inline-start: 1.25rem;
+    }
+
+    .filaments {
+        overflow-wrap: anywhere;
+        line-height: 1.5;
+    }
+}
+
+.page-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.65rem;
+    flex-shrink: 0;
+    max-width: 100%;
+}
+
+@media (max-width: 48rem) {
+    .page-header {
+        flex-direction: column;
+        text-align: center;
+    }
 }
